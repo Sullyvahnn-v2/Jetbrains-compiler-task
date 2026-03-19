@@ -18,7 +18,7 @@ By representing cargo sets as bit-vectors, we process all cargo types concurrent
 
 ---
 
-## 🚀 Algorithms
+## Algorithms
 
 ### 1. Naive BFS (Baseline)
 My initial approach used a multi-pass strategy that isolated each cargo type and ran independent Breadth-First Searches to track propagation.
